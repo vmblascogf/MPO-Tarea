@@ -8,11 +8,11 @@ mediante ramas independientes y documentar el proceso de desarrollo.
 
 ## Tabla de contenidos
 
-* [Descripción del proyecto]
-* [Acceso al respositorio]
-* [Estructura del proyecto]
-* [Mejoras implementadas]
-* [Tecnologías utilizadas]
+* [Descripción del proyecto] (#Descripción del proyecto)
+* [Acceso al respositorio] (#Acceso al respositorio)
+* [Estructura del proyecto] (#Estructura del proyecto)
+* [Mejoras implementadas] (#Mejoras implementadas)
+* [Tecnologías utilizadas] (#Tecnologías utilizadas)
 
 ## Descripción del proyecto
 S
