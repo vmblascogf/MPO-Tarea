@@ -15,7 +15,7 @@ mediante ramas independientes y documentar el proceso de desarrollo.
 - [Tecnologías utilizadas](#tecnologías-utilizadas)
 
 ## Descripción del proyecto
-S
+
 El proyecto consiste en crear una página web HTML a la que se le iran  incorporando 
 diferentes elementos para mejorar su estructura y contenido.
 
