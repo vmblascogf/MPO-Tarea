@@ -32,7 +32,8 @@ y asi gestionar las modificaciones mediante ramas y Pull Requests.
 MPO-Tarea/
 ├── .gitignore
 ├── README.md
-└── index.html
+├── index.html
+└── img
 ```
 
 ## Mejoras implementadas
