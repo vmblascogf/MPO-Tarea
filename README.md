@@ -27,12 +27,11 @@ y asi gestionar las modificaciones mediante ramas y Pull Requests.
     https://github.com/vmblascogf/MPO-Tarea.git
 
 ## Estructura del proyecto
-```text
+
 MPO-Tarea/
 ├── .gitignore
 ├── README.md
 └── index.html
-```
 
 ## Mejoras implementadas
 
