@@ -28,10 +28,12 @@ y asi gestionar las modificaciones mediante ramas y Pull Requests.
 
 ## Estructura del proyecto
 
+```text
 MPO-Tarea/
 ├── .gitignore
 ├── README.md
 └── index.html
+```
 
 ## Mejoras implementadas
 
