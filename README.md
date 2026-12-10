@@ -9,7 +9,7 @@ mediante ramas independientes y documentar el proceso de desarrollo.
 ## Tabla de contenidos
 
 - [Descripción del proyecto](#descripción-del-proyecto)
-- [Instalación](#instalación)
+- [Acceso al respositorio](#Acceso-al-respositorio)
 - [Estructura del proyecto](#estructura-del-proyecto)
 - [Mejoras implementadas](#mejoras-implementadas)
 - [Tecnologías utilizadas](#tecnologías-utilizadas)
